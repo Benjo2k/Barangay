@@ -1,0 +1,115 @@
+/* Businesses management styles */
+.hidden {
+    display: none !important;
+}
+
+.contact-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.contact-block i {
+    color: #e63946;
+    margin-right: 6px;
+}
+
+.resident-search-wrapper {
+    position: relative;
+}
+
+.resident-search-results {
+    position: absolute;
+    top: calc(100% + 2px);
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-top: none;
+    z-index: 99;
+    max-height: 240px;
+    overflow-y: auto;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.resident-search-results .result-item {
+    padding: 10px 14px;
+    border-bottom: 1px solid #f1f3f5;
+    cursor: pointer;
+}
+
+.resident-search-results .result-item:hover {
+    background: #f8f9fa;
+}
+
+.resident-search-results .result-item strong {
+    display: block;
+    color: #212529;
+}
+
+.resident-search-results .result-item span {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.selected-resident-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #e9ecef;
+    padding: 6px 12px;
+    border-radius: 999px;
+    margin-top: 6px;
+    font-size: 0.9rem;
+}
+
+.selected-resident-pill button {
+    border: none;
+    background: transparent;
+    color: #c92a2a;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.modal .form-grid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.modal textarea {
+    min-height: 120px;
+}
+
+.toast {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    padding: 12px 18px;
+    border-radius: 6px;
+    background: rgba(33, 37, 41, 0.95);
+    color: #fff;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 2000;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.toast.success {
+    background: #38b000;
+}
+
+.toast.error {
+    background: #c92a2a;
+}
+
+.toast.warning {
+    background: #f08c00;
+}

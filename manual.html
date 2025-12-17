@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Barangay Management Information System - User Manual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<style>
+  @page {
+    size: Letter;
+    margin: 1in;
+  }
+  body {
+    font-family: 'Libre Franklin', Arial, sans-serif;
+    color: #1f1f1f;
+    background: #f4f4f2;
+    margin: 0;
+    padding: 0;
+    counter-reset: page 201;
+  }
+  main {
+    max-width: 7in;
+    margin: 0 auto;
+    background: #fff;
+    padding: 1in 1.2in;
+    box-shadow: 0 0 30px rgba(0,0,0,0.08);
+  }
+  h1, h2, h3 {
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    color: #c2185b;
+    margin-top: 2.2rem;
+    margin-bottom: 0.6rem;
+  }
+  h1 { font-size: 2.1rem; border-bottom: 3px solid #ffe0ec; padding-bottom: 0.5rem; }
+  h2 { font-size: 1.5rem; border-left: 6px solid #ffcdd2; padding-left: 0.5rem; }
+  h3 { font-size: 1.25rem; color: #333; }
+  p { line-height: 1.6; margin: 0.4rem 0 1rem 0; }
+  ul { margin: 0.5rem 0 1.5rem 1.2rem; line-height: 1.5; }
+  li { margin-bottom: 0.4rem; }
+  code { font-family: 'Fira Code', monospace; background: #f7f7f9; padding: 0.1rem 0.3rem; border-radius: 4px; }
+  pre { background: #0a192f; color: #e0fbfc; padding: 0.9rem; border-radius: 10px; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; }
+  th, td { border: 1px solid #f1d2df; padding: 0.6rem; }
+  th { background: #fde6ef; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; }
+  blockquote { border-left: 4px solid #ff80ab; padding-left: 1rem; color: #5d5d5d; font-style: italic; }
+  .doc-header {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.78rem;
+    margin-bottom: 2rem;
+    color: #7a7a7a;
+  }
+  footer {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #A0A0A0;
+    margin-top: 3rem;
+  }
+</style>
+</head>
+<body>
+  <main>
+    <div class="doc-header">Barangay MIS User Manual &mdash; Page 202 onward</div>
+    <h1>Barangay Management Information System</h1>
+<h1>User Manual</h1>
+<p><strong>Document Version:</strong> 1.0<br><strong>System Build:</strong> December 2025 snapshot<br><strong>Audience:</strong> Barangay administrators, records officers, population/health workers, and resident portal users  </p>
+<hr>
+<h2>Table of Contents</h2>
+<ol>
+<li><a href="#introduction">Introduction</a>  </li>
+<li><a href="#system-overview">System Overview</a>  </li>
+<li><a href="#user-roles--access">User Roles &amp; Access</a>  </li>
+<li><a href="#getting-started">Getting Started</a>  </li>
+<li><a href="#navigating-the-admin-workspace">Navigating the Admin Workspace</a>  </li>
+<li><a href="#core-administrative-modules">Core Administrative Modules</a>  <ul>
+<li><a href="#dashboard">Dashboard</a>  </li>
+<li><a href="#resident-registry">Resident Registry</a>  </li>
+<li><a href="#household-profiles">Household Profiles</a>  </li>
+<li><a href="#barangay-officials">Barangay Officials</a>  </li>
+<li><a href="#organizations--community-groups">Organizations &amp; Community Groups</a>  </li>
+<li><a href="#resident-businesses">Resident Businesses</a>  </li>
+<li><a href="#user-accounts">User Accounts</a>  </li>
+<li><a href="#e-certificates-back-office">E-Certificates (Back Office)</a>  </li>
+<li><a href="#blotter--incident-reports">Blotter &amp; Incident Reports</a>  </li>
+<li><a href="#health-diseases--disabilities">Health, Diseases &amp; Disabilities</a>  </li>
+<li><a href="#announcements--news">Announcements &amp; News</a>  </li>
+<li><a href="#settings--system-utilities">Settings &amp; System Utilities</a></li>
+</ul>
+</li>
+<li><a href="#public-portal--resident-self-service">Public Portal &amp; Resident Self-Service</a>  </li>
+<li><a href="#data-standards--best-practices">Data Standards &amp; Best Practices</a>  </li>
+<li><a href="#troubleshooting--support">Troubleshooting &amp; Support</a></li>
+</ol>
+<hr>
+<h2>Introduction</h2>
+<p>The Barangay Management Information System (BMIS) centralizes demographic, civic, and administrative workflows for the barangay. This manual is modeled after the Dormify Manuscript layout and walks every user through the intent, navigation, and day-to-day procedures for both the internal admin console and the public-facing citizen portal.</p>
+<p>Use this guide when:</p>
+<ul>
+<li>Training new staff on onboarding, records maintenance, and certificate issuance.</li>
+<li>Reviewing the proper sequence of actions before publishing announcements or resolving blotter entries.</li>
+<li>Assisting residents in creating accounts and applying for online services.</li>
+</ul>
+<hr>
+<h2>System Overview</h2>
+<p>The platform runs on a PHP/JavaScript stack (XAMPP-compatible) with an admin console under <code>/frontend</code> and citizen-facing pages under <code>/public</code>. Core capabilities include:</p>
+<ul>
+<li><strong>Population &amp; Household Registry:</strong> End-to-end lifecycle tracking for residents, households, and linked businesses.</li>
+<li><strong>Governance Records:</strong> Assign and archive barangay officials and organizations.</li>
+<li><strong>E-Services:</strong> Accept, evaluate, and issue clearances, permits, and certificates digitally.</li>
+<li><strong>Community Safety:</strong> Maintain blotter records with geolocated purok information and status monitoring.</li>
+<li><strong>Public Communication:</strong> Publish announcements, news, and highlight barangay programs on the public site.</li>
+<li><strong>Health Monitoring:</strong> Capture disabilities, diseases, severity, and treatment status for residents.</li>
+<li><strong>User Administration:</strong> Govern staff/resident accounts, enforce verification, and keep audit trails.</li>
+</ul>
+<p>System components interact with the normalized database in <code>database/barangay_system.sql</code> and rely on centralized helpers under <code>backend/</code>. Assets are stored under <code>/uploads</code>.</p>
+<hr>
+<h2>User Roles &amp; Access</h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Access Point</th>
+<th>Capabilities</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>System Administrator</strong></td>
+<td><code>/auth/login.php</code></td>
+<td>Full access to admin console, configuration, and database backup tools.</td>
+</tr>
+<tr>
+<td><strong>Records/Encoder Staff</strong></td>
+<td><code>/auth/login.php</code> (role-restricted)</td>
+<td>Manage residents, households, certificates, and reports assigned to their role.</td>
+</tr>
+<tr>
+<td><strong>Health &amp; Social Worker</strong></td>
+<td><code>/auth/login.php</code></td>
+<td>Access the Health module plus read-only access to residents.</td>
+</tr>
+<tr>
+<td><strong>Citizen / Resident</strong></td>
+<td><code>/public/register.php</code>, <code>/public/login.php</code></td>
+<td>Maintain own profile, view announcements, request e-certificates, track applications.</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip:</strong> All admin routes pass through <code>backend/session_check.php</code>. Ensure every staff account is registered under <code>/frontend/user_management.php</code> with the proper role and status to avoid session loops.</p>
+</blockquote>
+<hr>
+<h2>Getting Started</h2>
+<ol>
+<li><p><strong>System Requirements</strong></p>
+<ul>
+<li>Windows workstation or server running XAMPP 8.x with Apache + MySQL enabled.</li>
+<li>PHP extensions: PDO, cURL, GD, JSON (enabled by default in XAMPP).</li>
+<li>Modern browser (Chrome/Edge latest) for the admin console.</li>
+</ul>
+</li>
+<li><p><strong>Initial Configuration</strong></p>
+<ul>
+<li>Import <code>database/barangay_system.sql</code> into MySQL.</li>
+<li>Update <code>backend/config/barangay_config.php</code> with official names, address, and contact channels displayed on the public site.</li>
+<li>Place official logos inside <code>/uploads/logo.png</code> and default images inside <code>/uploads/</code>.</li>
+<li>Create the initial admin credentials through the SQL seed or by temporarily enabling registration, then immediately update password via <strong>Settings → Change Password</strong>.</li>
+</ul>
+</li>
+<li><p><strong>Logging In</strong></p>
+<ul>
+<li>Admins: Go to <code>/auth/login.php</code>, enter email/password, then pass any 2FA if enabled.</li>
+<li>Residents: Register under <code>/public/register.php</code>, verify email via <code>/public/verify_email.php</code>, then log in under <code>/public/login.php</code>.</li>
+</ul>
+</li>
+<li><p><strong>Session Security</strong></p>
+<ul>
+<li>Sessions expire after inactivity. Use the <strong>Logout</strong> link in the sidebar (admin) or header (public) to avoid orphaned sessions.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2>Navigating the Admin Workspace</h2>
+<ul>
+<li><strong>Header:</strong> Displays page title, optional page icon, global alerts, and quick links (notifications, profile dropdown).</li>
+<li><strong>Sidebar (components/sidebar.php):</strong> Persistent navigation with active-state highlight. Modules include Dashboard, Officials, Residence, Certificates, Blotter, Health, Settings, etc. Hamburger toggle supports mobile screens.</li>
+<li><strong>Action Bars:</strong> Each module begins with primary actions (e.g., <em>Add Resident</em>, <em>New Blotter Record</em>). Buttons trigger modal forms.</li>
+<li><strong>Search &amp; Filters:</strong> Standardized filter row with dropdowns, keyword search, date pickers, and <em>Clear Filters</em> action.</li>
+<li><strong>Content Panels:</strong> Tables, cards, or charts that load asynchronously. Loading spinners indicate background API calls.</li>
+<li><strong>Modals:</strong> All create/edit flows open in compact modals with required fields flagged by <code>&lt;span class=&quot;required&quot;&gt;*&lt;/span&gt;</code>.</li>
+</ul>
+<p>Keyboard and accessibility: Tab order follows form layout, ESC closes modals, and <code>sidebar.js</code> handles overlay focus trapping.</p>
+<hr>
+<h2>Core Administrative Modules</h2>
+<h3>Dashboard</h3>
+<p>Location: <code>/dashboard/dashboard.php</code></p>
+<ul>
+<li><strong>Stats Row:</strong> Quick cards show totals for Residents, Officials, Certificates, Blotter Records, and User Accounts. Clicking a card jumps to the respective module.</li>
+<li><strong>Analytics:</strong> Chart.js visualizes Monthly Statistics and Population Distribution. Use the period dropdown (Last 6/12 months).</li>
+<li><strong>Quick Actions:</strong> Shortcut tiles for adding residents, managing officials, issuing certificates, logging blotter entries, updating households, and user accounts.</li>
+<li><strong>Recent Activity:</strong> Auto-refreshing feed of latest CRUD operations. Press the refresh icon to reload instantly.</li>
+</ul>
+<h3>Resident Registry</h3>
+<p>Location: <code>/frontend/residence.php</code></p>
+<ul>
+<li><strong>Filters:</strong> Gender, Purok 1–7, voter status, civil status, education level, and active vs. deceased status. Combine filters for granular queries.</li>
+<li><strong>Search:</strong> Keyword search across name, email, phone. Press <em>Enter</em> or pause typing to trigger results.</li>
+<li><strong>Pagination:</strong> Dynamic info (e.g., “Showing 1-25 of 480 entries”) with navigation buttons.</li>
+<li><strong>Add Resident Modal:</strong> Fields include:<ul>
+<li>Identity: First, Middle, Last name, Suffix, Gender, Birthdate.</li>
+<li>Demographics: Citizenship (defaults to Filipino), Religion, Civil Status, Education.</li>
+<li>Residency: Purok, address, years of stay, voter status.</li>
+<li>Contact: Email, mobile, phone.</li>
+<li>Additional tabs (scroll): Employment, household linkage, IDs.</li>
+</ul>
+</li>
+<li><strong>Actions:</strong> Edit, archive, or delete icons appear per row. Always verify before deleting; the system does not hard-delete linked records without confirmation.</li>
+<li><strong>Bulk Tasks:</strong> Export or import scripts can be plugged in via backend APIs (not exposed in UI by default).</li>
+</ul>
+<h3>Household Profiles</h3>
+<p>Location: <code>/frontend/household.php</code></p>
+<ul>
+<li><strong>Table:</strong> Lists household head, member count, and quick actions.</li>
+<li><strong>Add Household:</strong> Use <em>Add Household</em> (if enabled) or edit an existing entry to assign members.</li>
+<li><strong>Member Management:</strong> Type in the resident search box to fetch registered residents, then assign roles (Head, Spouse, Child, etc.).</li>
+<li><strong>Notes:</strong> Keep household contact data current; certificate workflows can reference these details for address validation.</li>
+</ul>
+<h3>Barangay Officials</h3>
+<p>Location: <code>/frontend/officials.php</code></p>
+<ul>
+<li><strong>Summary Cards:</strong> Active, Archived, Expiring Soon (next 30 days), and Vacant Posts.</li>
+<li><strong>Filters:</strong> Position dropdown plus keyword search.</li>
+<li><strong>Views:</strong> Toggle between <em>Current Officials</em> and <em>Archived Officials</em>. Archived view allows filtering by term year.</li>
+<li><strong>Create/Update Official Modal:</strong> Capture position, committee, term start/end, oath dates, and upload portrait photos (<code>/uploads/officials/</code>).</li>
+<li><strong>Expiring Alerts:</strong> Populate <code>expiringSoonPanel</code> to remind admin to prepare replacement or reappointment.</li>
+</ul>
+<h3>Organizations &amp; Community Groups</h3>
+<p>Location: <code>/frontend/organization.php</code></p>
+<ul>
+<li><strong>Use Case:</strong> Track civic orgs, youth groups, cooperatives.</li>
+<li><strong>Filters:</strong> Active/Inactive status plus search across organization name, leader, contact info.</li>
+<li><strong>Modal Workflow:</strong> <ol>
+<li>Click <em>New Organization</em>.</li>
+<li>Fill name, contact information, and optionally search for leader from the resident database.</li>
+<li>Set status (visible when editing) and save.</li>
+</ol>
+</li>
+<li><strong>Members Column:</strong> Shows aggregated count, sourced from related tables; clicking the row can open a detailed modal (if configured).</li>
+</ul>
+<h3>Resident Businesses</h3>
+<p>Location: <code>/frontend/businesses.php</code></p>
+<ul>
+<li><strong>Filters:</strong> Business type (Retail, Services, etc.) and Purok.</li>
+<li><strong>Search:</strong> Query across business name, owner, or keywords.</li>
+<li><strong>Add Business Flow:</strong> <ul>
+<li>Tap <em>Add Business</em>.</li>
+<li>Search and select a resident owner (AJAX search list).</li>
+<li>Provide business name, type, address, description, and contact numbers.</li>
+<li>Save to associate the business with the resident for future permits or economic profiling.</li>
+</ul>
+</li>
+<li><strong>Table Columns:</strong> Business Name, Type, Owner, Contact, Address/Purok, Registered date, Actions.</li>
+</ul>
+<h3>User Accounts</h3>
+<p>Location: <code>/frontend/user_management.php</code></p>
+<ul>
+<li><strong>Stats Grid:</strong> Pending, Active, Inactive, Suspended, and Total Users.</li>
+<li><strong>Filters:</strong> Status dropdown plus registration date range and keyword search.</li>
+<li><strong>Table:</strong> Displays resident link, email, mobile, role, account status, registration date, last login, and action buttons (approve, suspend, reset password).</li>
+<li><strong>Modal:</strong> Clicking an account opens <code>userModal</code> with detailed profile, verification documents, and status controls.</li>
+<li><strong>Workflow Tips:</strong><ol>
+<li>Approve residents only after verifying uploaded ID front/back and ID type/number.</li>
+<li>Suspend malicious accounts to block login without deleting their history.</li>
+</ol>
+</li>
+</ul>
+<h3>E-Certificates (Back Office)</h3>
+<p>Location: <code>/frontend/certificates.php</code></p>
+<ul>
+<li><strong>Stats:</strong> Pending, Approved, Declined, Total requests.</li>
+<li><strong>Reports:</strong> “Today’s Transactions” list and “Monthly Highlights” summary to identify peak demand per certificate type.</li>
+<li><strong>Actions:</strong> <em>New Request</em> button lets staff encode walk-in applications.</li>
+<li><strong>Filters:</strong> Status (pending/approved/declined), type (Clearance, Business Permit, Indigency), view (Active vs. Archived), and search by resident.</li>
+<li><strong>Table Columns:</strong> Resident, Certificate Type, Purpose, Schedule, Status, Submitted Date, and Actions (view, approve, decline, print).</li>
+<li><strong>Archiving:</strong> Move fulfilled certificates to archived view for compliance retention without cluttering the active queue.</li>
+</ul>
+<h3>Blotter &amp; Incident Reports</h3>
+<p>Location: <code>/frontend/blotter.php</code></p>
+<ul>
+<li><strong>Reports Panel:</strong> Summary of today’s reports and monthly totals; print highlights for council meetings.</li>
+<li><strong>Filters:</strong> Status (Pending/Ongoing/Resolved), Purok, date range, keyword search.</li>
+<li><strong>Table Columns:</strong> Case code, time of incident, description, purok, status, filed date, and action icons.</li>
+<li><strong>Create Blotter Modal:</strong> Capture complainant details, respondent, incident narrative, mediation schedule, and attach supporting files if implemented.</li>
+<li><strong>Tips:</strong> Always set follow-up reminders in the description to align with barangay justice timelines.</li>
+</ul>
+<h3>Health, Diseases &amp; Disabilities</h3>
+<p>Location: <code>/frontend/health_management.php</code></p>
+<ul>
+<li><strong>Filters:</strong> Record type (Disabilities/Diseases), status (Active/Inactive/Recovered), severity (Mild/Moderate/Severe), treatment required, date filter (Today/Week/Month/Year), plus keyword search.</li>
+<li><strong>Sections:</strong> Separate tables for Disabilities and Diseases, each with severity badges and treatment indicators.</li>
+<li><strong>Add Record:</strong> <ol>
+<li>Click <em>New Disability Record</em> or <em>New Disease Record</em>.</li>
+<li>Use the resident search to ensure the record is linked to an existing resident.</li>
+<li>Fill diagnosis, severity, onset date, treatment plan, and remarks.</li>
+</ol>
+</li>
+<li><strong>Use Cases:</strong> Track vulnerable sectors for social welfare reporting or emergency response planning.</li>
+</ul>
+<h3>Announcements &amp; News</h3>
+<p>Location: <code>/frontend/announcement.php</code></p>
+<ul>
+<li><strong>Filters:</strong> Type (Announcement/Event/Program) plus keyword search.</li>
+<li><strong>Table:</strong> Title, Type, Posted By, Date Posted, and Actions.</li>
+<li><strong>Modal:</strong> Compose announcements with title, type, rich content, and optional attachments (if enabled). Publishing instantly surfaces the news on <code>/public/announcements.php</code>.</li>
+<li><strong>Lifecycle:</strong> Edit or archive outdated announcements to keep the public site relevant.</li>
+</ul>
+<h3>Settings &amp; System Utilities</h3>
+<p>Location: <code>/frontend/settings.php</code></p>
+<ul>
+<li><strong>Change Email:</strong> Update the admin email address used for login/notifications. Requires current password for confirmation.</li>
+<li><strong>Change Password:</strong> Enforce complex passwords; prompts for current password, new password, and confirmation.</li>
+<li><strong>System Information:</strong> Displays current user name (sourced from linked <code>resident_information</code> or <code>user_accounts</code>) and environment details.</li>
+<li><strong>Database Backup:</strong> Trigger exports from the admin UI to download <code>.sql</code> backups for off-site storage.</li>
+</ul>
+<hr>
+<h2>Public Portal &amp; Resident Self-Service</h2>
+<h3>Homepage (<code>/public/index.php</code>)</h3>
+<ul>
+<li>Hero section featuring barangay identity and captain profile.</li>
+<li>Highlights barangay e-certificate services and provides quick “Apply Now” links.</li>
+<li>Carousel of officials and CTA to learn more about the barangay.</li>
+</ul>
+<h3>Resident Registration &amp; Login</h3>
+<ul>
+<li><strong>Register:</strong> <code>/public/register.php</code> collects name, contact, email, and password. Requires email verification through <code>/public/verify_email.php</code>.</li>
+<li><strong>Login:</strong> <code>/public/login.php</code> with forgot/reset flows at <code>/public/forgot_password.php</code> and <code>/public/reset_password.php</code>.</li>
+<li><strong>Profile Completion:</strong> <code>/public/profile.php</code> prompts residents to fill civil status, purok, citizenship, religion, and upload IDs. The e-certificate page (<code>/public/e-certificates.php</code>) enforces these checks before accepting applications.</li>
+</ul>
+<h3>E-Certificate Applications</h3>
+<ul>
+<li>Tabs for Barangay Clearance, Business Permit, and Certificate of Indigency.</li>
+<li>Residents must be logged in, have an approved user account, and complete required profile fields. The page lists missing fields when necessary.</li>
+<li>Application forms automatically pull resident names, contact details, and allow specifying purpose and pickup schedule.</li>
+<li>Residents can track submitted applications via <code>/public/my-applications.php</code>.</li>
+</ul>
+<h3>Announcements &amp; News</h3>
+<ul>
+<li><code>/public/announcements.php</code> and <code>/public/news.php</code> fetch published content from the admin module.</li>
+<li>Each entry shows title, type, date, summary, and read-more link.</li>
+</ul>
+<h3>Account Utilities</h3>
+<ul>
+<li><code>/public/profile.php</code>: Update contact info, upload IDs, and see approval status.</li>
+<li><code>/public/verify_email.php</code>: Handles the email confirmation token sent after registration.</li>
+<li><code>/public/profile.php</code> also surfaces application history and certificate download links when approved.</li>
+</ul>
+<hr>
+<h2>Data Standards &amp; Best Practices</h2>
+<ul>
+<li><strong>Naming Convention:</strong> Capitalize proper nouns; avoid abbreviations in official records.</li>
+<li><strong>Purok Encoding:</strong> Limit values to numeric 1–7 per dropdowns implemented in Residents, Blotter, and Business modules.</li>
+<li><strong>Document Uploads:</strong> Store official photos under <code>/uploads/officials/</code> and resident attachments under <code>/uploads/resident/</code>. Maintain consistent file naming (e.g., <code>lastname_firstname_id-front.jpg</code>).</li>
+<li><strong>Status Codes:</strong> Use only supported statuses (<code>Active</code>, <code>Inactive</code>, <code>Deceased</code>, etc.) to prevent filter mismatches.</li>
+<li><strong>Archival Policy:</strong> Archive (instead of delete) officials and certificates to preserve audit history.</li>
+<li><strong>Backups:</strong> Run database backups weekly via Settings or via <code>mysqldump</code>, and keep at least one off-site copy.</li>
+</ul>
+<hr>
+<h2>Troubleshooting &amp; Support</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Possible Cause</th>
+<th>Resolution</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cannot log in to admin console</td>
+<td>Session expired or role revoked</td>
+<td>Clear browser cache, ensure account status is Active under User Management, reset password if necessary.</td>
+</tr>
+<tr>
+<td>Residents cannot apply for e-certificates</td>
+<td>Profile incomplete or account not approved</td>
+<td>Advise resident to finish profile in <code>/public/profile.php</code> and ensure admin approves account with ID images uploaded.</td>
+</tr>
+<tr>
+<td>Missing statistics on Dashboard</td>
+<td>Backend cron/API not returning data</td>
+<td>Reload page, then inspect browser console or <code>backend/db.php</code> for DB connection issues.</td>
+</tr>
+<tr>
+<td>Images not loading on public site</td>
+<td>Missing files under <code>/uploads/</code> or incorrect paths</td>
+<td>Upload images again or update <code>barangay_config.php</code> paths.</td>
+</tr>
+<tr>
+<td>Filters do not update tables</td>
+<td>Stale JS bundle or API failure</td>
+<td>Press Ctrl+F5 to clear cache; check browser network tab for failed <code>fetch</code> calls and review PHP logs in <code>error.log</code>.</td>
+</tr>
+<tr>
+<td>Backup download fails</td>
+<td>No write permission in <code>uploads/</code> or PHP execution limit reached</td>
+<td>Run manual <code>mysqldump</code>, then review folder permissions and PHP <code>max_execution_time</code>.</td>
+</tr>
+</tbody></table>
+<p><strong>Support Tips</strong></p>
+<ol>
+<li>Keep <code>error.log</code> (root directory) monitored for PHP exceptions.</li>
+<li>For code-level issues, review relevant module file under <code>/frontend/</code> or API handler under <code>/backend/api/</code>.</li>
+<li>Document incidents in the Blotter module for accountability.</li>
+</ol>
+<hr>
+<p><strong>End of Manual</strong></p>
+
+    <footer>Confidential - Barangay Use Only</footer>
+  </main>
+</body>
+</html>

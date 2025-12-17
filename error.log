@@ -1,0 +1,825 @@
+[16-Nov-2025 03:07:29 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:07:30 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:07:30 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:07:30 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:07:30 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:07:30 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:07:30 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:07:30 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:07:57 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:07:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:07:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:07:58 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:07:58 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:07:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:07:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:07:58 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:44:06 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:44:06 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:44:06 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:44:07 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:44:07 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:44:07 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:44:07 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:44:07 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:52:28 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:52:28 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:52:28 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:52:28 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:52:28 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:52:28 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:52:28 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:52:28 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:52:31 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:52:31 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:52:31 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:52:32 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[16-Nov-2025 03:52:32 Europe/Berlin] Database connection established successfully
+[16-Nov-2025 03:52:32 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[16-Nov-2025 03:52:32 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[16-Nov-2025 03:52:32 Europe/Berlin] Auto-migration (blotter_participants table) failed: SQLSTATE[HY000]: General error: 1005 Can't create table `barangay_system`.`blotter_participants` (errno: 150 "Foreign key constraint is incorrectly formed")
+[17-Nov-2025 13:50:33 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:50:33 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:50:33 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:50:33 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:50:33 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:50:33 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:53:58 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:53:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:53:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:53:59 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:53:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:53:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:54:02 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:54:02 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:54:02 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:54:03 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:54:03 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:54:03 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:54:04 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:54:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:54:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:54:04 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:54:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:54:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:56:02 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:56:02 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:56:02 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:56:02 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:56:02 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:56:02 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:56:03 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:56:03 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:56:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 13:56:04 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 13:56:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 13:56:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 14:00:21 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 14:00:21 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 14:00:21 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 14:00:21 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 14:00:21 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 14:00:21 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 14:00:24 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 14:00:24 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 14:00:24 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[17-Nov-2025 14:00:24 Europe/Berlin] Database connection established successfully
+[17-Nov-2025 14:00:24 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[17-Nov-2025 14:00:24 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 12:58:42 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 12:58:42 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 12:58:42 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 12:58:42 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 12:58:42 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 12:58:42 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 13:49:21 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 13:49:22 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 13:49:22 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 13:49:22 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 13:49:22 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 13:49:22 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 13:57:53 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 13:57:53 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 13:57:53 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 13:57:53 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 13:57:53 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 13:57:53 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:04:47 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:04:47 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:04:47 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:04:47 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:04:48 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:04:48 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:04:51 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:04:52 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:04:52 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:04:52 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:04:52 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:04:52 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:09:04 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:09:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:09:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:09:05 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:09:05 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:09:05 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:11:21 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:11:21 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:11:21 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:11:21 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:11:21 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:11:21 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:12:23 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:12:23 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:12:23 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:12:23 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:12:23 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:12:23 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:12:24 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:12:24 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:12:24 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:12:24 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:12:25 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:12:25 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:15:26 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:15:26 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:15:26 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:15:26 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:15:27 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:15:27 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:24:04 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:24:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:24:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:24:04 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:24:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:24:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:40:42 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:40:43 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:40:43 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:40:43 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:40:43 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:40:43 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:43:37 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:43:38 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:43:38 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 14:43:38 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 14:43:38 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 14:43:38 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 15:03:50 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 15:03:50 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 15:03:50 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 15:03:50 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 15:03:50 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 15:03:50 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 15:03:59 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 15:03:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 15:03:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 15:03:59 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 15:03:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 15:03:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 15:04:14 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 15:04:14 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 15:04:14 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 15:04:14 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 15:04:14 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 15:04:14 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 15:51:43 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 15:51:43 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 15:51:43 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[18-Nov-2025 15:51:43 Europe/Berlin] Database connection established successfully
+[18-Nov-2025 15:51:43 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[18-Nov-2025 15:51:43 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 10:43:45 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 10:43:45 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 10:43:45 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 10:43:45 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 10:43:45 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 10:43:45 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 11:12:40 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 11:12:40 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 11:12:40 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 11:12:40 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 11:12:40 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 11:12:40 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:52:47 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:52:47 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:52:47 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:52:48 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:52:48 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:52:48 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:53:59 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:53:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:53:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:53:59 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:00 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:00 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:54:03 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:03 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:03 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:54:03 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:03 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:03 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:54:08 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:09 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:09 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:54:09 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:09 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:09 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:54:50 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:50 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:50 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:54:51 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:51 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:51 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:54:57 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:54:58 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:54:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:54:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:55:11 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:55:11 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:55:11 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:55:11 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:55:11 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:55:11 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:55:21 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:55:21 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:55:21 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:55:21 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:55:21 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:55:21 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:58:56 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:58:57 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:58:57 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:58:57 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:58:57 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:58:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:59:09 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:59:10 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:59:10 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:59:10 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:59:10 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:59:10 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:59:12 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:59:12 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:59:12 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:59:12 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:59:12 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:59:12 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:59:13 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:59:13 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:59:13 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 13:59:13 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 13:59:13 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 13:59:13 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:14:06 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:14:06 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:14:06 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:14:06 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:14:06 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:14:06 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:16:15 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:16:15 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:16:15 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:16:15 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:16:15 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:16:15 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:27:05 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:27:05 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:27:06 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:27:06 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:27:06 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:27:06 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:27:12 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:27:12 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:27:12 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:27:12 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:27:12 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:27:12 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:27:41 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:27:41 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:27:41 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:27:42 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:27:42 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:27:42 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:28:00 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:28:00 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:28:00 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:28:00 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:28:00 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:28:00 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:30:47 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:30:47 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:30:47 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:30:48 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:30:48 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:30:48 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:31:41 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:31:41 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:31:41 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:31:41 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:31:41 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:31:41 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:39:16 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:39:16 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:39:16 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:39:16 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:39:16 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:39:16 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:41:15 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:41:15 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:41:15 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:41:15 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:41:15 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:41:15 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:41:31 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:41:31 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:41:31 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:41:31 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:41:32 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:41:32 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:43:44 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:43:44 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:43:44 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:43:45 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:43:45 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:43:45 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:48:19 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:48:19 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:48:19 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:48:19 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:48:20 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:48:20 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:54:00 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:54:00 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:54:00 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:54:00 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:54:00 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:54:00 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:54:34 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:54:34 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:54:34 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:54:34 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:54:34 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:54:34 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:56:49 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:56:50 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:56:50 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:56:50 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:56:50 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:56:50 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:57:19 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:57:19 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:57:19 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:57:19 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:57:19 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:57:19 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:57:23 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:57:23 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:57:23 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:57:23 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:57:23 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:57:23 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:59:38 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:59:38 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:59:38 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:59:38 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:59:38 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:59:38 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:59:52 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:59:52 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:59:52 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:59:52 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:59:52 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:59:52 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:59:58 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:59:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:59:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 14:59:58 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 14:59:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 14:59:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:12 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:12 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:12 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:13 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:13 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:13 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:15 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:15 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:15 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:15 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:15 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:15 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:16 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:16 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:16 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:16 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:16 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:16 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:54 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:54 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:54 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:54 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:54 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:54 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:57 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:58 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:59 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:00:59 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:00:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:00:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:01:37 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:01:37 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:01:37 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:01:37 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:01:37 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:01:37 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:01:41 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:01:41 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:01:41 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:01:41 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:01:42 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:01:42 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:01:55 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:01:55 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:01:55 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:01:55 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:01:55 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:01:55 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:02:17 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:02:17 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:02:17 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:02:17 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:02:17 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:02:17 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:02:22 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:02:22 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:02:22 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:02:22 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:02:22 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:02:22 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:03:25 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:03:25 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:03:25 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:03:25 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:03:25 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:03:25 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:04:03 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:04:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:04:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:04:04 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:04:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:04:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:10:25 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:10:26 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:10:26 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:10:26 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:10:26 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:10:26 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:10:26 Europe/Berlin] Error creating certificate request: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'Form_Data' in 'field list'
+[21-Nov-2025 15:11:55 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:11:55 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:11:55 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:11:55 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:11:55 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:11:55 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:19:59 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:19:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:19:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:19:59 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:20:00 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:20:00 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:20:58 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:20:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:20:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:20:58 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:20:58 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:20:58 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:26:10 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:26:10 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:26:10 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:26:10 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:26:10 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:26:10 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:32:10 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:32:10 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:32:10 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:32:10 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:32:10 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:32:10 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:32:12 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:32:12 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:32:12 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:32:12 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:32:12 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:32:12 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:00 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:00 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:00 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:00 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:00 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:00 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:40 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:40 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:40 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:41 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:41 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:41 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:51 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:51 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:51 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:51 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:51 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:51 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:54 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:54 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:54 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:54 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:54 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:54 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:59 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:35:59 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:35:59 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:35:59 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:36:01 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:36:01 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:36:01 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:36:02 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:36:02 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:36:02 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:36:02 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:36:02 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:36:02 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:36:02 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:36:02 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:36:02 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:36:03 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:36:03 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:36:03 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:36:03 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:36:03 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:36:03 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:36:07 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:36:08 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:36:08 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:36:08 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:36:08 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:36:08 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:39:23 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:39:23 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:39:23 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:39:23 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:39:23 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:39:23 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:40:35 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:40:36 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:40:36 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:40:36 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:40:36 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:40:36 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:42:05 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:42:05 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:42:05 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:42:05 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:42:05 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:42:05 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:44:13 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:44:13 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:44:13 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:44:13 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:44:14 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:44:14 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:45:32 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:45:32 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:45:32 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:45:32 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:45:32 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:45:32 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:47:49 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:47:49 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:47:50 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:47:50 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:47:50 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:47:50 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:48:47 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:48:47 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:48:47 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 15:48:48 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 15:48:48 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 15:48:48 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 16:09:18 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 16:09:18 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 16:09:18 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 16:09:19 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 16:09:19 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 16:09:19 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 16:09:30 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 16:09:30 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 16:09:30 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 16:09:30 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 16:09:30 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 16:09:30 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 16:15:37 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 16:15:38 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 16:15:38 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 16:15:38 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 16:15:38 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 16:15:38 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 16:15:38 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 16:15:38 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 16:15:38 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 16:15:38 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 16:15:39 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 16:15:39 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 17:23:52 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 17:23:52 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 17:23:52 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 17:23:52 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 17:23:52 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 17:23:52 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 17:33:27 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 17:33:27 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 17:33:27 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 17:33:27 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 17:33:28 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 17:33:28 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 17:36:01 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 17:36:01 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 17:36:01 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 17:36:01 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 17:36:01 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 17:36:01 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 17:36:04 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 17:36:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 17:36:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 17:36:04 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 17:36:04 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 17:36:04 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 21:44:27 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 21:44:27 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 21:44:27 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[21-Nov-2025 21:44:27 Europe/Berlin] Database connection established successfully
+[21-Nov-2025 21:44:27 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[21-Nov-2025 21:44:27 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[22-Nov-2025 05:37:42 Europe/Berlin] Database connection established successfully
+[22-Nov-2025 05:37:42 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[22-Nov-2025 05:37:43 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[22-Nov-2025 05:37:43 Europe/Berlin] Database connection established successfully
+[22-Nov-2025 05:37:43 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[22-Nov-2025 05:37:43 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[22-Nov-2025 05:43:24 Europe/Berlin] Database connection established successfully
+[22-Nov-2025 05:43:24 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[22-Nov-2025 05:43:24 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[22-Nov-2025 05:43:24 Europe/Berlin] Database connection established successfully
+[22-Nov-2025 05:43:24 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[22-Nov-2025 05:43:24 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[22-Nov-2025 05:43:28 Europe/Berlin] Database connection established successfully
+[22-Nov-2025 05:43:28 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[22-Nov-2025 05:43:28 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[22-Nov-2025 05:43:28 Europe/Berlin] Database connection established successfully
+[22-Nov-2025 05:43:28 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[22-Nov-2025 05:43:28 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[22-Nov-2025 10:09:37 Europe/Berlin] Database connection established successfully
+[22-Nov-2025 10:09:37 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[22-Nov-2025 10:09:37 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[22-Nov-2025 10:09:37 Europe/Berlin] Database connection established successfully
+[22-Nov-2025 10:09:37 Europe/Berlin] Auto-migration: email_verified column added to user_accounts table
+[22-Nov-2025 10:09:37 Europe/Berlin] Auto-migration: email_verified column removed from user_accounts table
+[24-Nov-2025 14:57:26 Europe/Berlin] Database connection established successfully
+[24-Nov-2025 14:57:26 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[24-Nov-2025 14:57:26 Europe/Berlin] Database connection established successfully
+[24-Nov-2025 14:57:26 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[26-Nov-2025 14:28:47 Europe/Berlin] Database connection established successfully
+[26-Nov-2025 14:28:47 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[26-Nov-2025 14:28:47 Europe/Berlin] Database connection established successfully
+[26-Nov-2025 14:28:47 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[26-Nov-2025 17:45:16 Europe/Berlin] Database connection established successfully
+[26-Nov-2025 17:45:16 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[26-Nov-2025 17:45:17 Europe/Berlin] Database connection established successfully
+[26-Nov-2025 17:45:17 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[29-Nov-2025 14:24:34 Europe/Berlin] Database connection established successfully
+[29-Nov-2025 14:24:34 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[29-Nov-2025 14:24:34 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[29-Nov-2025 14:24:35 Europe/Berlin] Database connection established successfully
+[29-Nov-2025 14:24:35 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[29-Nov-2025 14:24:35 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[29-Nov-2025 14:31:33 Europe/Berlin] Database connection established successfully
+[29-Nov-2025 14:31:34 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[29-Nov-2025 14:31:34 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[29-Nov-2025 14:31:34 Europe/Berlin] Database connection established successfully
+[29-Nov-2025 14:31:34 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[29-Nov-2025 14:31:34 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:13:35 Europe/Berlin] Database connection established successfully
+[01-Dec-2025 15:13:35 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[01-Dec-2025 15:13:35 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:13:35 Europe/Berlin] Database connection established successfully
+[01-Dec-2025 15:13:35 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[01-Dec-2025 15:13:35 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:14:44 Europe/Berlin] Database connection established successfully
+[01-Dec-2025 15:14:44 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[01-Dec-2025 15:14:44 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:14:44 Europe/Berlin] Database connection established successfully
+[01-Dec-2025 15:14:44 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[01-Dec-2025 15:14:44 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:16:59 Europe/Berlin] Database connection established successfully
+[01-Dec-2025 15:16:59 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[01-Dec-2025 15:16:59 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:16:59 Europe/Berlin] Database connection established successfully
+[01-Dec-2025 15:16:59 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[01-Dec-2025 15:16:59 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:51:19 Europe/Berlin] Database connection established successfully
+[01-Dec-2025 15:51:20 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[01-Dec-2025 15:51:20 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:51:21 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[01-Dec-2025 15:51:22 Europe/Berlin] Database connection established successfully
+[01-Dec-2025 15:51:22 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[01-Dec-2025 15:51:22 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[01-Dec-2025 15:51:23 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[02-Dec-2025 12:32:00 Europe/Berlin] Database connection established successfully
+[02-Dec-2025 12:32:00 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[02-Dec-2025 12:32:00 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[02-Dec-2025 12:32:00 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[02-Dec-2025 12:32:00 Europe/Berlin] Database connection established successfully
+[02-Dec-2025 12:32:01 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[02-Dec-2025 12:32:01 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[02-Dec-2025 12:32:01 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[02-Dec-2025 12:33:08 Europe/Berlin] Database connection established successfully
+[02-Dec-2025 12:33:08 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[02-Dec-2025 12:33:08 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[02-Dec-2025 12:33:09 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[02-Dec-2025 12:33:09 Europe/Berlin] Database connection established successfully
+[02-Dec-2025 12:33:09 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[02-Dec-2025 12:33:09 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[02-Dec-2025 12:33:09 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[05-Dec-2025 09:10:13 Europe/Berlin] Database connection established successfully
+[05-Dec-2025 09:10:13 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[05-Dec-2025 09:10:13 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[05-Dec-2025 09:10:13 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[05-Dec-2025 09:10:13 Europe/Berlin] Database connection established successfully
+[05-Dec-2025 09:10:13 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[05-Dec-2025 09:10:13 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[05-Dec-2025 09:10:13 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[05-Dec-2025 09:14:24 Europe/Berlin] Database connection established successfully
+[05-Dec-2025 09:14:24 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[05-Dec-2025 09:14:24 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[05-Dec-2025 09:14:24 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[05-Dec-2025 09:14:25 Europe/Berlin] Database connection established successfully
+[05-Dec-2025 09:14:25 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[05-Dec-2025 09:14:25 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[05-Dec-2025 09:14:25 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[05-Dec-2025 16:16:57 Europe/Berlin] Database connection established successfully
+[05-Dec-2025 16:16:57 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[05-Dec-2025 16:16:57 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[05-Dec-2025 16:16:57 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[05-Dec-2025 16:16:57 Europe/Berlin] Database connection established successfully
+[05-Dec-2025 16:16:57 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[05-Dec-2025 16:16:57 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[05-Dec-2025 16:16:58 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:40:46 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:40:47 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:40:47 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:40:47 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:40:47 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:40:47 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:40:47 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:40:47 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:41:35 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:41:35 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:41:35 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:41:35 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:41:35 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:41:35 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:41:35 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:41:35 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:45:50 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:45:50 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:45:50 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:45:50 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:45:50 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:45:50 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:45:50 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:45:50 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:50:04 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:50:05 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:50:05 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:50:05 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:50:05 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:50:05 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:50:05 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:50:05 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:50:25 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:50:25 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:50:25 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:50:25 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'
+[07-Dec-2025 06:50:25 Europe/Berlin] Database connection established successfully
+[07-Dec-2025 06:50:25 Europe/Berlin] Auto-migration: email_verification_tokens table ensured
+[07-Dec-2025 06:50:25 Europe/Berlin] Auto-migration: password_reset_tokens table ensured
+[07-Dec-2025 06:50:25 Europe/Berlin] Auto-migration (Business_ID column/FK) note: SQLSTATE[42000]: Syntax error or access violation: 1061 Duplicate key name 'idx_business_id'

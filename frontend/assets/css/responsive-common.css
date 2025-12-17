@@ -1,0 +1,296 @@
+/* Common Responsive Utilities for Barangay System */
+
+/* Mobile Navigation Toggle */
+.mobile-nav-toggle {
+    display: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1001;
+    background: #2c2c2c;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: all 0.2s ease;
+}
+
+.mobile-nav-toggle:hover {
+    background: #404040;
+    transform: translateY(-1px);
+}
+
+.mobile-nav-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 999;
+    backdrop-filter: blur(2px);
+}
+
+/* Base responsive utilities */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.form-responsive {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+    .form-responsive {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 12px;
+    }
+    
+    .table th, .table td {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+    
+    .btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+    
+    .modal-content {
+        width: 92%;
+        margin: 15px;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .mobile-nav-toggle {
+        display: block;
+    }
+    
+    .sidebar {
+        width: 280px !important;
+        position: fixed !important;
+        left: -280px !important;
+        transition: left 0.3s ease !important;
+        z-index: 1000 !important;
+        height: 100vh !important;
+    }
+    
+    .sidebar.active {
+        left: 0 !important;
+    }
+    
+    .main-content {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+    
+    .top-header {
+        font-size: 14px !important;
+    }
+    
+    .mobile-nav-toggle {
+        display: inline-flex !important;
+    }
+    
+    .content-wrapper, .dashboard-content {
+        padding: 15px !important;
+    }
+    
+    .form-responsive {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .form-section {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+    
+    .form-title {
+        font-size: 16px;
+    }
+    
+    .table-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .table {
+        min-width: 600px;
+    }
+    
+    .table th, .table td {
+        padding: 8px 6px;
+        font-size: 12px;
+    }
+    
+    .table-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .table-title {
+        font-size: 14px;
+    }
+    
+    .search-box {
+        width: 100%;
+        justify-content: stretch;
+    }
+    
+    .search-box input {
+        flex: 1;
+    }
+    
+    .action-buttons {
+        gap: 4px;
+    }
+    
+    .action-buttons .btn {
+        padding: 6px 8px;
+        font-size: 10px;
+    }
+    
+    .modal-content {
+        width: 95%;
+        margin: 10px;
+        max-height: 95vh;
+    }
+    
+    .modal-form-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .modal-header {
+        padding: 15px;
+    }
+    
+    .modal-title {
+        font-size: 18px;
+    }
+    
+    .modal-body {
+        padding: 20px;
+    }
+    
+    .tabs {
+        flex-direction: column;
+    }
+    
+    .tab-button {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .content-wrapper, .dashboard-content {
+        padding: 10px !important;
+    }
+    
+    .form-section {
+        padding: 12px;
+    }
+    
+    .form-title {
+        font-size: 14px;
+    }
+    
+    .table-header {
+        padding: 10px;
+    }
+    
+    .table th, .table td {
+        padding: 6px 4px;
+        font-size: 11px;
+    }
+    
+    .search-box {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .btn {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+    
+    .modal-body {
+        padding: 15px;
+    }
+    
+    .modal-footer {
+        padding: 15px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .modal-btn {
+        width: 100%;
+    }
+    
+    .top-header {
+        font-size: 12px !important;
+        padding: 12px !important;
+    }
+    
+    .mobile-nav-toggle {
+        display: inline-flex !important;
+        font-size: 16px !important;
+        width: 36px !important;
+        height: 36px !important;
+        padding: 8px !important;
+        margin-left: 10px !important;
+    }
+    
+    .top-header .header-title {
+        font-size: 12px !important;
+    }
+    
+    .stats-section {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+    
+    .stat-card {
+        display: flex;
+        align-items: center;
+        text-align: left;
+        padding: 12px;
+    }
+}
+
+/* Utility Classes */
+.hide-mobile {
+    display: block;
+}
+
+.show-mobile {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .hide-mobile {
+        display: none;
+    }
+    
+    .show-mobile {
+        display: block;
+    }
+}
+
+/* Common mobile navigation JavaScript */
+/* JavaScript required for mobile navigation functionality */
